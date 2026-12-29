@@ -6,14 +6,14 @@ function Product()
     return(
         <div class="products">
         <div class="box">
-            <img src={one} width="300px"/>
+            <img src={one} alt="games" width="300px"/>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident sed laborum perferendis doloremque magnam! Est ullam dolor molestias. Earum, beatae.</p>
      </div>
      <div class="box">
-            <img src={two} width="300px"/>
+            <img src={two} alt="games" width="300px"/>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident sed laborum perferendis doloremque magnam! Est ullam dolor molestias. Earum, beatae.</p>
      </div><div class="box">
-            <img src={three} width="300px"/>
+            <img src={three} alt="games" width="300px"/>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident sed laborum perferendis doloremque magnam! Est ullam dolor molestias. Earum, beatae.</p>
      </div>
      </div>
